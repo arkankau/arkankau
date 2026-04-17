@@ -1,6 +1,6 @@
 # Hi there, I'm Arkan Fadhil Kautsar 👋
 
-[![Website](https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://arkankau.com)
+[![Website](https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://arkanfadhilkautsar.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arkanfadhilkautsar)
 [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arkankau@seas.upenn.edu)
 
